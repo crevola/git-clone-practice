@@ -1,7 +1,6 @@
 # git-clone-practice
 
-git/github workshop
-
+git/github workshop - GitHub edit
 
 
 name : walid el kafaf
